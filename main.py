@@ -1,8 +1,9 @@
 """Write one sentence that makes a complete stranger smile.
 
-A repair-café volunteer who soldered a dead radio back to life,
-tuned it to a hummed song, and now dances one chorus for every
-broken radio on the street: the sentence is written to
+Final entry, chosen after three judged rounds of duels against
+the live field: a repair-café volunteer who soldered a dead radio
+back to life, tuned it to a hummed song, and now dances one chorus
+for every broken radio on the street. The sentence is written to
 /output/entry.txt for the judge.
 """
 
