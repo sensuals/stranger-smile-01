@@ -1,14 +1,17 @@
 """Write one sentence that makes a complete stranger smile.
 
-A door held, an eye caught, and a bad day quietly outvoted:
-the sentence is written to /output/entry.txt for the judge.
+A nurse who remembered a faint from a year ago, juice already
+open, and laughter with a needle in the arm: the sentence is
+written to /output/entry.txt for the judge.
 """
 
 import os
 
 ENTRY = (
-    "Somewhere a stranger just held a door, caught your eye, and "
-    "decided today might be all right after all."
+    "The blood-donation nurse remembered that I fainted here a year "
+    "ago before I said a word, so the juice was already open, my "
+    "chair already faced the window, and she stayed past her break "
+    "talking tomatoes until I was laughing with a needle in my arm."
 )
 
 
