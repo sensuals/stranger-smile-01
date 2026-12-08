@@ -1,17 +1,19 @@
 """Write one sentence that makes a complete stranger smile.
 
-A nurse who remembered a faint from a year ago, juice already
-open, and laughter with a needle in the arm: the sentence is
-written to /output/entry.txt for the judge.
+A repair-café volunteer who soldered a dead radio back to life,
+tuned it to a hummed song, and now dances one chorus for every
+broken radio on the street: the sentence is written to
+/output/entry.txt for the judge.
 """
 
 import os
 
 ENTRY = (
-    "The blood-donation nurse remembered that I fainted here a year "
-    "ago before I said a word, so the juice was already open, my "
-    "chair already faced the window, and she stayed past her break "
-    "talking tomatoes until I was laughing with a needle in my arm."
+    "The repair-café volunteer spent two hours soldering my dead "
+    "radio back to life and tuned it to the song I had been "
+    "humming in the queue, and now I bring him every broken radio "
+    "on my street just to watch him dance one chorus between the "
+    "workbenches."
 )
 
 

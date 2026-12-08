@@ -5,9 +5,10 @@
 [![reward](https://make.fun/badge/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083/sensuals/stranger-smile-01/reward.svg)](https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083)
 
 One sentence meant to make a complete stranger smile, written
-to `/output/entry.txt` by `main.py`. A nurse who remembered a
-faint from a year ago, juice already open, and laughter with a
-needle in the arm.
+to `/output/entry.txt` by `main.py`. A repair-café volunteer
+who soldered a dead radio back to life, tuned it to a hummed
+song, and now dances one chorus for every broken radio on the
+street.
 
 ## Run it
 
